@@ -1,0 +1,27 @@
+body{
+    background: rgb(105, 160, 233);
+    font: normal 28px Arial;
+}
+header{
+    text-align: center;
+    padding: 20px
+}
+section{
+    max-width: 350px;
+    height: 300px;
+    background: white;
+    margin: auto;
+    border: 2px solid;
+    border-radius: 10px;
+    text-align: center;
+}
+img{
+    width: 80px; 
+    cursor: pointer;
+    transition: transform 0.5s;
+    margin: 10px;
+}
+img:hover{
+    transform: scale(1.25);
+}
+
